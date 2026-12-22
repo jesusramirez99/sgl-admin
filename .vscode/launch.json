@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SIL (desarrollo local)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "flutterMode": "debug",
+      "toolArgs": [
+        "--dart-define=PRODUCTION=false",
+        "--dart-define=MI_CLAVE_SECRETA=clave-local"
+      ]
+    }
+  ]
+}
